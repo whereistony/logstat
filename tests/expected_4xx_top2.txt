@@ -1,0 +1,17 @@
+Requests:         5
+Malformed lines:  1
+
+Status codes:
+  4xx       5  100.0%
+
+Top 2 IPs:
+       3  198.51.100.23
+       1  10.0.0.5
+
+Top 2 paths:
+       1  /.env
+       1  /admin
+
+Requests per hour:
+  09  ###########################               2
+  13  ########################################  3
